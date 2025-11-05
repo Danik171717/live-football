@@ -1,11 +1,9 @@
 
 <template>
- 
-
-  <header class="flex w-full items-center justify-between bg-blue-900 shadow-sm py-2 sticky top-0 z-50 text-gray-500">
+  <header class="flex w-full items-center justify-between bg-black shadow-sm py-2 sticky top-0 z-50 text-gray-500">
 
     <div class="basis-1/4 flex items-center justify-start px-8 min-w-40 max-sm:basis-auto">
-      <img src="assets/image/arizonalogo.jpg" class="w-16 h-16 bg-white rounded-full p-1 shadow-md hover:scale-110 transition-transform" alt="Logo"></div>
+      <img src="assets/image/logo.png.png" class="w-16 h-16 bg-white rounded-full p-1 shadow-md hover:scale-110 transition-transform" alt="Logo"></div>
 
     <div class="basis-1/4 max-sm:basis-auto"></div>
       <nav :class="{
@@ -70,29 +68,8 @@
 </footer>
 </template>
 <script setup lang="ts">
-import { useHead } from "#app";
 import { ref } from "vue";
-useHead({
-    script: [
-        {
-            async: true,
 
-src: 'https://www.googletagmanager.com/gtag/js?id=G-XDVKVHQNNP',
-        },
-        {
-            innerHTML:`
-            window.dataLayer = window.dataLayer  [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-XDVKVHQNNP');            
-            ` ,
-            type: 'text/javascript',
-        },
-    ],
-    _dangerouslyDisableSanitizersByTagID: {
-        gtag: ['innerHTML'],
-    },
-})
 
 const burger = ref<boolean>(false)
 const submenu = ref<boolean>(false)
