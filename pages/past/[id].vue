@@ -14,7 +14,7 @@
           @click="showVideo = !showVideo"
           class="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-lg font-semibold transition transform hover:scale-105"
         >
-          🎬 Watch Review
+          Watch Review
         </button>
       </div>
 
